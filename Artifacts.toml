@@ -8,7 +8,7 @@ os = "linux"
 
     [[NEO.download]]
     sha256 = "93b226883cde48fc39351ed27b97b9b793617db7797fa22a7d76ec5d4edc1f37"
-    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.35.39758+3/NEO.v26.35.39758.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.35.39758+4/NEO.v26.35.39758.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
 [[NEO]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
@@ -19,4 +19,4 @@ os = "linux"
 
     [[NEO.download]]
     sha256 = "f91fe30e30d5b77b0da95abe09302d23b6899cc6c10e4a97b33fe745b13bb382"
-    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.35.39758+3/NEO.v26.35.39758.x86_64-linux-gnu-cxx11-debug+true.tar.gz"
+    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.35.39758+4/NEO.v26.35.39758.x86_64-linux-gnu-cxx11-debug+true.tar.gz"

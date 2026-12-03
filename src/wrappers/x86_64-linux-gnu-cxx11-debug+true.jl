@@ -18,13 +18,13 @@ function __init__()
     JLLWrappers.@init_library_product(
         libigdrcl,
         "lib/intel-opencl/libigdrcl.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
+        nothing,
     )
 
     JLLWrappers.@init_library_product(
         libze_intel_gpu,
         "lib/libze_intel_gpu.so.1",
-        RTLD_LAZY | RTLD_DEEPBIND,
+        nothing,
     )
 
     JLLWrappers.@generate_init_footer()
