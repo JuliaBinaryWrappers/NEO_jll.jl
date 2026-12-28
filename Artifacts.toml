@@ -2,21 +2,21 @@
 arch = "x86_64"
 cxxstring_abi = "cxx11"
 debug = "false"
-git-tree-sha1 = "4d6fa354ce2d7e57b5ea68888f87b285c40d1c24"
+git-tree-sha1 = "708a0e9daaf7e4966d9f050a91b614c504b56007"
 libc = "glibc"
 os = "linux"
 
     [[NEO.download]]
-    sha256 = "1f23623192fcb4bcad3fb502237af67c746ba27ab1a3f3ce4bbaf71f43edccd3"
-    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.44.40734+0/NEO.v26.44.40734.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
+    sha256 = "ef99d4b9243588098a325709f6b20d5a38f3919135263d95d01c63b629f35186"
+    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.44.40734+1/NEO.v26.44.40734.x86_64-linux-gnu-cxx11-debug+false.tar.gz"
 [[NEO]]
 arch = "x86_64"
 cxxstring_abi = "cxx11"
 debug = "true"
-git-tree-sha1 = "cce62048a78b7dc9b0ed8da9b762924aaececf5d"
+git-tree-sha1 = "79c292248660dab848c817e9644f76476cbd3117"
 libc = "glibc"
 os = "linux"
 
     [[NEO.download]]
-    sha256 = "e5d2d77f3624ad6f3b6f9e22477c9fdb21b044b6e8fd726bde796e0b10f4648b"
-    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.44.40734+0/NEO.v26.44.40734.x86_64-linux-gnu-cxx11-debug+true.tar.gz"
+    sha256 = "477ce718ec4cff39ede8c168b5e5ac9384b005fc3ea49f95554350294823b780"
+    url = "https://github.com/JuliaBinaryWrappers/NEO_jll.jl/releases/download/NEO-v26.44.40734+1/NEO.v26.44.40734.x86_64-linux-gnu-cxx11-debug+true.tar.gz"
